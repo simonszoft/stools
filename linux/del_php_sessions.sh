@@ -25,6 +25,13 @@ fi
 # Configuration / Konfiguráció:
 # ------------------------------------------------------------------------------
 
+# Command to execute (delete or list) / Végrehajtandó parancs (delete vagy list)
+if [ -n "$1" ]; then
+    COMMAND="$1"
+else
+    COMMAND="delete"
+fi
+
 # Directory containing PHP session files /  Könyvtár(ak), ahol a PHP munkamenet fájlok találhatók
 if [ -n "$2" ]; then
     SESSION_DIR="$2"
@@ -97,10 +104,14 @@ for dir in $SESSION_DIR; do
         echo "Directory: $dir - files found: ${#files[@]}" >> "$LOG_FILE"
     fi
 
+    # if command=delete / ha a parancs törlés
+    if [ "$COMMAND" = "delete" ]; then
     # Delete each old session file / Minden régi munkamenet fájl törlése
-    for file in "${files[@]}"; do
+    for file in "${files[@]}"; do        
         rm -f -- "$file"
     done
+    fi
+
 done
 
 # End time / Befejezési idő

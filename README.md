@@ -4,6 +4,7 @@ Simon's tools for System administrators
 * Linux (Debian, Ubuntu)
     * install_motd.sh (MOTD installer script for Debian and Ubuntu Linux distributions)
     * del_php_sessions.sh (PHP session cleanup script / PHP munkamenet tisztító szkript)
+    * mrip.sh (Most resource-intensive processes / Leginkább erőforrást fogyasztó folyamatok)
 
 * Windows (10, 11)
     * wincs.cmd (Windows Classic Setting script)
