@@ -1,12 +1,14 @@
 # stools
 Simon's tools for System administrators
 
+* Linux (Debian, Ubuntu)
+    * install_motd.sh (MOTD installer script for Debian and Ubuntu Linux distributions)
+    * del_php_sessions.sh (PHP session cleanup script / PHP munkamenet tisztító szkript)
+
 * Windows (10, 11)
     * wincs.cmd (Windows Classic Setting script)
     * [winamo.cmd](https://github.com/simonszoft/stools/blob/main/windows/doc/winamo.md) (WinGet and More installer script)
     * [egyre.cmd](https://github.com/simonszoft/stools/blob/main/windows/doc/egyre.md) (Egyszeru Rendszergazda eszkoztar) - currently only Hungarian language version
-* Linux (Debian, Ubuntu)
-    * install_motd.sh (MOTD installer script for Debian and Ubuntu Linux distributions)
 
 ## Screenshots
 
